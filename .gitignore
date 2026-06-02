@@ -1,0 +1,46 @@
+# 编译产物
+build/
+dist/
+*.bin
+*.elf
+*.hex
+*.o
+*.a
+*.so
+
+# 依赖
+node_modules/
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 敏感信息 - API密钥等
+secrets.h
+config_private.h
+*.env
+credentials.json
+
+# 操作系统
+Thumbs.db
+.DS_Store
+Desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 日志
+*.log
+
+# 临时文件
+tmp/
+temp/
